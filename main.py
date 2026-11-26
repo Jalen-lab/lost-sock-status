@@ -53,6 +53,14 @@ def main() -> None:
     with open(path, "w", encoding="utf-8") as handle:
         handle.write(LINE)
     os.chmod(path, 0o644)
+    # Read it back: the entry that counts is the file on disk, so verify
+    # it is exactly the line, one line, inside the 1-120 character gate.
+    with open(path, encoding="utf-8") as handle:
+        written = handle.read()
+    if written != LINE:
+        raise ValueError("entry.txt on disk does not match the entry line")
+    if not 1 <= len(written) <= 120 or "\n" in written or "\r" in written:
+        raise ValueError(f"entry.txt failed the gate: {len(written)} characters")
     print(LINE)
 
 
