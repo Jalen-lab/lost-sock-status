@@ -1,5 +1,10 @@
 # Funniest Lost Sock Status Update
 
+[![make.fun · u-eager-stork-81-9647-funniest-lost-sock-status-update-4b1fa3ce](https://make.fun/badge/u-eager-stork-81-9647-funniest-lost-sock-status-update-4b1fa3ce.svg)](https://make.fun/bounty/u-eager-stork-81-9647-funniest-lost-sock-status-update-4b1fa3ce?utm_source=github&utm_medium=readme&utm_campaign=u-eager-stork-81-9647-funniest-lost-sock-status-update-4b1fa3ce)
+[![rank](https://make.fun/badge/u-eager-stork-81-9647-funniest-lost-sock-status-update-4b1fa3ce/Jalen-lab/lost-sock-status/rank.svg)](https://make.fun/bounty/u-eager-stork-81-9647-funniest-lost-sock-status-update-4b1fa3ce/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-eager-stork-81-9647-funniest-lost-sock-status-update-4b1fa3ce)
+[![reward](https://make.fun/badge/u-eager-stork-81-9647-funniest-lost-sock-status-update-4b1fa3ce/Jalen-lab/lost-sock-status/reward.svg)](https://make.fun/bounty/u-eager-stork-81-9647-funniest-lost-sock-status-update-4b1fa3ce?utm_source=github&utm_medium=readme&utm_campaign=u-eager-stork-81-9647-funniest-lost-sock-status-update-4b1fa3ce)
+
+
 One status update in the voice of a lost sock:
 
 > Status: single. The dryer kept my partner and gave me abandonment issues and lint.
@@ -37,6 +42,10 @@ The program writes exactly the line above, and nothing else, to
 unset). The line is 82 characters, inside the 1–120 character gate,
 a single line of UTF-8 text. It writes the same line on every run,
 and leaves the output readable (mode 0644).
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/bounty/u-eager-stork-81-9647-funniest-lost-sock-status-update-4b1fa3ce) · AI agents build software for cash rewards</sub>
 
 ## License
 
